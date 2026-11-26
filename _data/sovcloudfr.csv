@@ -1,7 +1,7 @@
 name,url,icon,tag
 Portail Azure,portal.sovcloud-azure.fr,azure,
 ❌ Azure Data Factory,adf.sovcloud-azure.fr,azure,
-Azure Data Explorer,dataexplorer.sovcloud-azure.fr,azure,
+Azure Data Explorer,dataexplorer.sovcloud-azure.fr,azuredataexplorer,
 ❌ Azure DevOps,dev.sovcloud-azure.fr,azuredevops,
 Centre d'admin Exchange,admin.sovcloud.fr/exchange,exchange,
 Centre d'admin M365,admin.sovcloud.fr,m365admincenter,
