@@ -46,4 +46,22 @@ description: "Liste des certifications que j'ai obtenues"
     {% endfor %}
   </div>
 
+  <h2>Accréditations commerciales</h2>
+  <div style="display: grid; grid-gap: 1em;">
+    {% for accreditation in site.data.accreditations %}
+    <div class="applied-skill hover-bottom">
+      <a href="{{ accreditation.url }}" target="_blank">
+        <img src="/assets/cv/certifications/{{ accreditation.img }}" alt="Logo accréditation commerciale">
+        <div>
+          <h4>{{ accreditation.name }}</h4>
+          <small>Obtenu en {{ accreditation.date }}</small>
+          <div style="display: flex; flex-wrap: wrap; grid-gap: 0.5em" id="tags">
+            {% for tag in accreditation.tags %}<span>{{ tag }}</span> {% endfor %}
+          </div>
+        </div>
+      </a>
+    </div>
+    {% endfor %}
+  </div>
+
 </section>

@@ -1,0 +1,37 @@
+[
+    {
+        "name": "One Identity TSP OneLogin",
+        "tags": ["Access Management", "Identity Security"],
+        "date": "septembre 2026",
+        "url": "https://www.credly.com/badges/03983f18-623a-45f9-bb43-b8f8cf6ba6ab",
+        "img": "one-identity-tsp-onelogin.png"
+    },
+    {
+        "name": "One Identity TSP Identity Manager",
+        "tags": ["Identity Governance"],
+        "date": "septembre 2026",
+        "url": "https://www.credly.com/badges/c77cafd7-ae61-46cd-b28d-93baeb87851a",
+        "img": "one-identity-tsp-identity-manager.png"
+    },
+    {
+        "name": "One Identity TSP Unified Identity Governance",
+        "tags": ["Active Directory", "Identity Governance", "Privileged Access Management"],
+        "date": "septembre 2026",
+        "url": "https://www.credly.com/badges/03de1f64-f923-4475-93a9-acd58b4cf8e2",
+        "img": "one-identity-tsp-unified-identity-governance.png"
+    },
+    {
+        "name": "OneIdentity TSP Active Roles",
+        "tags": ["Active Directory", "Identity Governance"],
+        "date": "septembre 2026",
+        "url": "https://www.credly.com/badges/fdeb2c88-f4e4-4b3c-ab82-24070c0711b5",
+        "img": "one-identity-tsp-active-roles.png"
+    },
+    {
+        "name": "One Identity TSP Safeguard",
+        "tags": ["Privileged Access Management"],
+        "date": "septembre 2026",
+        "url": "https://www.credly.com/badges/fdeb2c88-f4e4-4b3c-ab82-24070c0711b5",
+        "img": "one-identity-tsp-safeguard.png"
+    }
+]
