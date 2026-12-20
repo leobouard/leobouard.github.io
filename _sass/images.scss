@@ -4,7 +4,7 @@ img.github-repository {
 
 img.github-gist,
 img.github-repository {
-    border: 1px solid var(--mediumaccent);
-    border-radius: var(--borderradius);
+    @include bordered;
+    @include rounded;
     padding-bottom: 2px;
 }

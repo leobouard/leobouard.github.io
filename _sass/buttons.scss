@@ -4,11 +4,11 @@ a.no-decoration {
 
 .button-primary {
     padding: 0.75em 1.5em;
-    border: 1px solid var(--primary);
+    @include bordered(var(--primary));
     font-family: var(--titlefont);
     color: var(--primary);
     background: var(--background);
-    border-radius: var(--borderradius);
+    @include rounded;
 }
 
 .button-primary:hover {
@@ -51,10 +51,10 @@ a.smaller {
 
 a.solution {
     display: block;
-    border: var(--border);
+    @include bordered;
     text-align: center;
     padding: 8px;
-    border-radius: var(--borderradius);
+    @include rounded;
     max-width: 180px;
     margin: 2em auto;
     text-align: center;

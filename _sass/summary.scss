@@ -1,6 +1,5 @@
 div.summary {
-    display: flex;
-    flex-direction: column;
+    @include flex-column;
     gap: 5px;
 }
 
@@ -8,8 +7,7 @@ div.summary a {
     background: var(--background);
     display: block;
     padding: 10px;
-    border: var(--border);
-    border-radius: var(--borderradius);
+    @include bordered-card(10px);
     text-decoration: none;
 }
 

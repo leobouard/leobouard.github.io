@@ -10,6 +10,6 @@
 
 div.all-tags a.selected,
 .hover-popout:hover {
-    box-shadow: 4px 4px 0 0 var(--secondary);
+    @include popout-shadow;
     transform: translate(-4px, -4px);
 }

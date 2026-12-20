@@ -26,7 +26,7 @@ div.cookies {
     background: var(--lightaccent);
     padding: 1.5em;
     margin: 1em;
-    border-radius: var(--borderradius);
+    @include rounded;
     text-align: center;
     box-shadow: 4px 4px var(--mediumaccent);
 }

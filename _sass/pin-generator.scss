@@ -3,11 +3,12 @@ div.pin-generator {
 }
 
 .pin-generator-controls {
-	border: 1px solid var(--mediumaccent);
+	@include bordered;
 	padding: 0.5em;
 	font-size: small;
 	background: var(--lightaccent);
 	color: var(--heavyaccent);
+	@include rounded;
 	border-radius: var(--borderradius) var(--borderradius) 0 0;
     display: flex;
     justify-content: space-between;
@@ -30,7 +31,7 @@ div.pin-generator {
 
 .pin-generator-results {
 	padding: 2em;
-	border: 1px solid var(--mediumaccent);
+	@include bordered;
 	border-top: 0;
     border-radius: 0 0 var(--borderradius) var(--borderradius);
 	display: grid;

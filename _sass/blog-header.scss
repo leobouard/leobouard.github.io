@@ -2,8 +2,8 @@ section.blog-header {
     background: var(--accent);
     color: var(--background);
     margin: 1em;
-    box-shadow: 4px 4px 0 0 var(--secondary);
-    border-radius: var(--borderradius);
+    @include popout-shadow;
+    @include rounded;
     font-family: var(--titlefont);
 }
 

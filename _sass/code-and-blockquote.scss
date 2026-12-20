@@ -22,9 +22,9 @@ pre {
 
 div.highlighter-rouge {
     background-color: var(--lightaccent);
-    border: var(--border);
+    @include bordered;
     padding: 10px;
-    border-radius: var(--borderradius);
+    @include rounded;
 }
 
 div.highlighter-rouge:before {
@@ -71,7 +71,5 @@ pre code {
 p code,
 li code,
 table code {
-    background-color: var(--lightaccent);
-    padding: 4px;
-    border-radius: var(--borderradius);
+    @include chip(4px);
 }

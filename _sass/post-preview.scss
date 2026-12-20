@@ -1,11 +1,11 @@
 .post-preview {
+    @include bordered;
+    @include rounded;
     background: var(--background);
     text-decoration: none;
     min-width: 15em;
     transition: transform ease-in-out 200ms;
     position: relative;
-    border-radius: var(--borderradius);
-    border: 1px solid var(--mediumaccent);
     break-inside: avoid;
 }
 
@@ -49,8 +49,6 @@ span.date {
 }
 
 .article-tags span {
-    background: var(--lightaccent);
-    padding: 0.1em 0.5em;
-    border-radius: var(--borderradius);
+    @include chip(0.1em 0.5em);
     font-size: smaller;
 }

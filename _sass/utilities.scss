@@ -1,0 +1,92 @@
+@mixin rounded {
+    border-radius: var(--borderradius);
+}
+
+@mixin bordered($color: null) {
+    @if $color == null {
+        border: var(--border);
+    } @else {
+        border: 1px solid $color;
+    }
+}
+
+@mixin bordered-card($padding: 1em) {
+    padding: $padding;
+    border: var(--border);
+    @include rounded;
+}
+
+@mixin chip($padding: 0 0.5em) {
+    padding: $padding;
+    background-color: var(--lightaccent);
+    @include rounded;
+}
+
+@mixin flex-column {
+    display: flex;
+    flex-direction: column;
+}
+
+@mixin flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@mixin popout-shadow {
+    box-shadow: 4px 4px 0 0 var(--secondary);
+}
+
+@mixin hard-shadow($color, $size: 4px) {
+    box-shadow: $size $size 0 0 $color;
+}
+
+@mixin grid-auto($size) {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min($size, 100%), 1fr));
+}
+
+.rounded {
+    @include rounded;
+}
+
+.bordered {
+    @include bordered;
+}
+
+.card-sm {
+    @include bordered-card(0.5em);
+}
+
+.card {
+    @include bordered-card(1em);
+}
+
+.chip {
+    @include chip;
+}
+
+.chip-bordered {
+    @include chip;
+    @include bordered;
+}
+
+.flex-column {
+    @include flex-column;
+}
+
+.flex-center {
+    @include flex-center;
+}
+
+.margin-auto {
+    margin: auto;
+}
+
+.grid-auto-sm {
+    @include grid-auto(15em);
+}
+
+.grid-auto-md {
+    @include grid-auto(18rem);
+}

@@ -5,9 +5,9 @@ ul.task-list {
 
 li.task-list-item {
     padding: 0.5em 1em;
-    border: 1px solid var(--mediumaccent);
+    @include bordered;
     margin: 0.5em 0;
-    border-radius: var(--borderradius);
+    @include rounded;
     position: relative;
 }
 

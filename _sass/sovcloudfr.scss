@@ -1,6 +1,6 @@
 div.sovcloudfr-link {
-    border: 1px solid var(--mediumaccent);
-    border-radius: var(--borderradius);
+    @include bordered;
+    @include rounded;
     min-height: 4em;
     position: relative;
     padding: 1em 4em 1em 1em;
