@@ -6,7 +6,7 @@ description: "Liste des certifications que j'ai obtenues"
 ---
 
 <section class="blog-page">
-  <a href="/cv" class="no-decoration button-primary" style="display: inline-block; margin-bottom: 2em;">
+  <a href="/cv" class="no-decoration button-primary hover-bottom" style="display: inline-block; margin-bottom: 2em;">
     <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
     <span>Retour au CV</span>
   </a>
@@ -15,7 +15,7 @@ description: "Liste des certifications que j'ai obtenues"
   <h2>Certifications éditeurs</h2>
   <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(12em, 15em), 1fr)); grid-gap: 1em;">
     {% for certificate in site.data.certificates %}
-    <div class="certification-full">
+    <div class="certification-full hover-bottom">
       <a href="{{ certificate.url }}" target="_blank">
         {% if certificate.code %}<span class="code">{{ certificate.code }}</span>{% endif %}
         <div class="glow"></div>
@@ -31,7 +31,7 @@ description: "Liste des certifications que j'ai obtenues"
   <h2>Compétences appliquées Microsoft</h2>
   <div style="display: grid; grid-gap: 1em;">
     {% for skill in site.data.applied-skills %}
-    <div class="applied-skill">
+    <div class="applied-skill hover-bottom">
       <a href="{{ skill.url }}" target="_blank">
         <img src="/assets/cv/certifications/applied-skill.svg" alt="Logo compétence appliquée">
         <div>
@@ -49,7 +49,7 @@ description: "Liste des certifications que j'ai obtenues"
   <h2>Accréditations commerciales</h2>
   <div style="display: grid; grid-gap: 1em;">
     {% for accreditation in site.data.accreditations %}
-    <div class="applied-skill">
+    <div class="applied-skill hover-bottom">
       <a href="{{ accreditation.url }}" target="_blank">
         <img src="/assets/cv/certifications/{{ accreditation.img }}" alt="Logo accréditation commerciale">
         <div>
