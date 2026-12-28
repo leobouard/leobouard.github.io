@@ -104,7 +104,7 @@ Depuis *PC1* ou *PC2*, on va faire la demande de certificat avec la combinaison 
 
 Voici le contenu de notre fichier `TwoWayDocEncryption.inf` :
 
-```inf
+```plaintext
 [Version]
 Signature = "$Windows NT$"
  
