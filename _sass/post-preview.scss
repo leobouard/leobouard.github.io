@@ -19,10 +19,10 @@
     font-size: large;
 }
 
-.carte:nth-child(5n + 2) { --c: var(--blue);   --s: var(--blue-shade); }
-.carte:nth-child(5n + 3) { --c: var(--mint); --s: var(--mint-shade); }
-.carte:nth-child(5n + 4) { --c: var(--amber);  --s: var(--amber-shade); }
-.carte:nth-child(5n + 5) { --c: var(--coral); --s: var(--coral-shade); }
+.post-preview:nth-child(5n + 2) { --c: var(--blue);   --s: var(--blue-shade); }
+.post-preview:nth-child(5n + 3) { --c: var(--mint); --s: var(--mint-shade); }
+.post-preview:nth-child(5n + 4) { --c: var(--amber);  --s: var(--amber-shade); }
+.post-preview:nth-child(5n + 5) { --c: var(--coral); --s: var(--coral-shade); }
 
 .post-preview:hover {
   transform: translate(4px, 4px);

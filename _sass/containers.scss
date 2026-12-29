@@ -17,7 +17,7 @@ section.comments,
 section.author-info {
     position: relative;
     padding: 2rem;
-    max-width: 800px;
+    max-width: 850px;
     @include rounded;
     overflow-x: auto;
     scrollbar-width: none;
@@ -40,7 +40,7 @@ div.flex-center {
 div.all-posts {
     display: grid;
     width: 100%;
-    grid-gap: 1em;
+    grid-gap: 1.5em;
     grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr));
 }
 
