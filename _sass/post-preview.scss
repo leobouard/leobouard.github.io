@@ -1,28 +1,32 @@
 .post-preview {
+    --s: var(--purple-shade);
+    --c: var(--purple);
+
     @include bordered;
     @include rounded;
+    border: 2px solid var(--c);
     background: var(--background);
     text-decoration: none;
     min-width: 15em;
     transition: transform ease-in-out 200ms;
     position: relative;
     break-inside: avoid;
+    box-shadow: 0.33em 0.33em 0 var(--s);
 }
 
 .post-preview a {
     text-decoration: inherit;
-    padding: 1em;
     display: block;
 }
 
 span.date {
-    color: var(--heavyaccent);
     font-size: small;
+    display: block;
+    background: var(--purple);
 }
 
 .post-preview i {
     font-size: larger;
-    color: var(--primary);
     margin-right: 0.5em;
 }
 
