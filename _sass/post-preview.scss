@@ -11,7 +11,12 @@
     transition: transform ease-in-out 200ms;
     position: relative;
     break-inside: avoid;
-    box-shadow: 0.33em 0.33em 0 var(--s);
+    box-shadow: 6px 6px 0 var(--s);
+}
+
+.carte:hover {
+  transform: translate(4px, 4px);
+  box-shadow: 2px 2px 0 var(--s);
 }
 
 .post-preview a {
@@ -23,6 +28,8 @@ span.date {
     font-size: small;
     display: block;
     background: var(--purple);
+    padding: 0.5em 1em;
+    color: var(--absolute);
 }
 
 .post-preview i {
@@ -36,7 +43,7 @@ span.date {
 
 .post-preview:hover h3 {
     text-decoration: underline;
-    color: var(--primary);
+    color: var(--purple);
 }
 
 .post-preview p {
