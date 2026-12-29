@@ -44,11 +44,6 @@ div.all-posts {
     grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr));
 }
 
-div.all-posts:first-child {
-    grid-column: 2 span;
-    font-size: large;
-}
-
 section.recommandation {
     background: var(--accent);
     margin: 1em;

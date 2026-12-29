@@ -14,7 +14,17 @@
     box-shadow: 6px 6px 0 var(--s);
 }
 
-.carte:hover {
+.post-preview:nth-child(1) {
+    grid-column: 2 span;
+    font-size: large;
+}
+
+.carte:nth-child(5n + 2) { --c: var(--blue);   --s: var(--blue-shade); }
+.carte:nth-child(5n + 3) { --c: var(--mint); --s: var(--mint-shade); }
+.carte:nth-child(5n + 4) { --c: var(--amber);  --s: var(--amber-shade); }
+.carte:nth-child(5n + 5) { --c: var(--coral); --s: var(--coral-shade); }
+
+.post-preview:hover {
   transform: translate(4px, 4px);
   box-shadow: 2px 2px 0 var(--s);
 }
@@ -27,7 +37,7 @@
 span.date {
     font-size: small;
     display: block;
-    background: var(--purple);
+    background: var(--c);
     padding: 0.5em 1em;
     color: var(--absolute);
 }
@@ -63,3 +73,5 @@ span.date {
     @include chip(0.1em 0.5em);
     font-size: smaller;
 }
+
+
