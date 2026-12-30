@@ -8,7 +8,7 @@
     background: var(--background);
     text-decoration: none;
     min-width: 15em;
-    transition: transform ease-in-out 200ms;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;;
     position: relative;
     break-inside: avoid;
     box-shadow: 6px 6px 0 var(--s);
@@ -79,10 +79,9 @@ span.date {
     font-size: smaller;
 }
 
-@media (min-width: 760px) {
-    .grille { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (min-width: 550px) {
     .post-preview:nth-child(1) {
-        grid-column: span 2;
+        grid-column: 1;
         font-size: normal;
     }
 }
