@@ -82,6 +82,6 @@ span.date {
 @media (max-width: 550px) {
     .post-preview:nth-child(1) {
         grid-column: 1;
-        font-size: normal;
+        font-size: inherit;
     }
 }
