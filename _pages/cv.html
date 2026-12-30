@@ -157,7 +157,7 @@ description: "Toutes mes expériences, mes formations et certifications"
   disponibles, et voici les derniers qui ont été publiés :</p>
 <div class="all-posts">
   {% for post in posts %}
-  {% include post-preview.html id=post.id date=post.date title=post.title description=post.description tags=post.tags %}
+  {% include post-preview.html id=post.id date=post.date title=post.title description=post.description tags=post.tags cv=true %}
   {% endfor %}
 </div>
 <div style="display: flex; margin: 1em 0;">

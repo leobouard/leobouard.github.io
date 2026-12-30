@@ -1,4 +1,4 @@
-<article class="post-preview" id="tag-container">
+<article class="post-preview" id="tag-container" {% if include.cv == true %}style="grid-column: inherit; font-size: inherit;"{% endif %}>
   <a href="{{ include.id }}">
     <span class="date"><i class="fa-regular fa-calendar"></i>Publié le {% include format-date.html date=include.date %}</span>
     <div style="padding: 1em;">
