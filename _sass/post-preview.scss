@@ -79,7 +79,7 @@ span.date {
     font-size: smaller;
 }
 
-@media (min-width: 550px) {
+@media (max-width: 550px) {
     .post-preview:nth-child(1) {
         grid-column: 1;
         font-size: normal;
